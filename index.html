@@ -97,6 +97,7 @@ button.project:focus-visible{outline:3px solid var(--silver);outline-offset:3px}
 .cert{display:flex;flex-direction:column}
 .cert p{margin-top:.2rem}
 dialog{max-width:580px;width:calc(100% - 2rem);border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);padding:1.8rem}
+dialog .btn{border-color:var(--btn);color:var(--blue)}
 dialog::backdrop{background:rgba(25,12,6,.68)}
 dialog dt{font-weight:700;color:var(--blue);margin-top:.9rem}
 dialog dd{margin:.15rem 0 0;color:var(--muted)}
@@ -273,10 +274,11 @@ footer{background:var(--foot-bg);color:var(--foot-ink);border-top:1px solid var(
 
 <section class="sec" id="projects"><div class="wrap reveal">
   <p class="kicker">Projects</p>
-  <h2>Analysis that led to action</h2>
+  <h2>Selected analysis and transformation projects</h2>
   <p class="sub">Select a card to read the summary.</p>
   <div class="grid">
     <button class="project" data-open="p1"><small>Healthcare · Microsoft Excel</small><h3>Healthcare patient appointment no-show analysis</h3><p>Appointment no-show patterns across clinic branches, specialties, patient demographics, attendance history and scheduling periods.</p><span class="more">Read summary →</span></button>
+    <button class="project" data-open="p2" aria-haspopup="dialog"><small>Business Analysis · Healthcare Transformation</small><h3>Apex Health Network – Closed-Loop Medication &amp; Pharmacy Optimisation</h3><p>Capstone case study evaluating fragmented medication workflows across 12 hospitals and 45 outpatient clinics, with an integrated digital solution and phased delivery plan.</p><span class="more">Read case study →</span></button>
   </div>
 </div></section>
 
@@ -355,6 +357,22 @@ footer{background:var(--foot-bg);color:var(--foot-ink);border-top:1px solid var(
   </dl>
   <div class="btns"><button class="btn" data-close>Close</button></div>
 </dialog>
+
+<dialog id="p2" aria-labelledby="apex-title">
+  <h3 id="apex-title">Apex Health Network – Closed-Loop Medication &amp; Pharmacy Optimisation</h3>
+  <ul class="chips"><li>Business Analysis Capstone</li><li>Hybrid Agile</li><li>Digital Transformation</li></ul>
+  <dl>
+    <dt>Business problem</dt><dd>Disconnected prescribing, pharmacy, inventory, administration and billing systems across 12 hospitals and 45 outpatient clinics create safety risks, duplicated work, stockouts, waste and revenue leakage.</dd>
+    <dt>Objectives</dt><dd>Improve medication safety and traceability, inventory visibility, operational efficiency, compliance and reporting.</dd>
+    <dt>Analysis approach</dt><dd>Stakeholder identification and prioritisation, power–interest matrix, RACI, communication planning, root cause analysis, current- and future-state workflows, options appraisal, business case and risk assessment.</dd>
+    <dt>Key finding</dt><dd>The integrated closed-loop platform scored 4.35/5 in the case study’s weighted options appraisal, ahead of doing nothing, strengthening manual controls and isolated departmental tools.</dd>
+    <dt>Recommendation</dt><dd>Connect electronic prescribing, clinical decision support, pharmacy verification, dispensing, inventory, barcode medication administration, eMAR, billing and analytics. Use Hybrid Agile with formal clinical safety gates, a controlled pilot and phased rollout.</dd>
+    <dt>Expected benefits</dt><dd>Fewer medication errors, reduced waste and stockouts, better billing capture and stronger auditability. These are proposed benefits, not measured implementation results.</dd>
+    <dt>Project deliverables</dt><dd><ul><li><a href="projects/apex-capstone.pptx" download>Capstone presentation (PowerPoint)</a></li><li><a href="projects/apex-questions-1-7.pptx" download>Detailed analysis: Questions 1–7 (PowerPoint)</a></li><li><a href="projects/apex-business-case.pptx" download>Senior management business case (PowerPoint)</a></li></ul></dd>
+  </dl>
+  <div class="btns"><button class="btn" data-close>Close</button></div>
+</dialog>
+
 
 <script>
 (function(){
